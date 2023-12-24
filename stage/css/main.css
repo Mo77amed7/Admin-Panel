@@ -1,0 +1,27 @@
+* {
+  box-sizing: border-box;
+}
+
+.page {
+  min-height: 100vh;
+}
+.page .content {
+  width: calc(100% - 250px);
+  padding: 15px;
+  float: right;
+  min-height: 100%;
+  transition: 0.3s;
+  will-change: width;
+}
+
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 250px;
+  height: 100%;
+  background-color: #eee;
+  will-change: width;
+  transition: 0.3s;
+  padding: 15px;
+}/*# sourceMappingURL=main.css.map */

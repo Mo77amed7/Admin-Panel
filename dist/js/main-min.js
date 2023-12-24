@@ -1,0 +1,1 @@
+var myFName="Mohamed",mySName="Ahmed";
