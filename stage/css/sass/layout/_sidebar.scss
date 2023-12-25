@@ -8,4 +8,7 @@
     will-change: width;
     transition: 0.3s;
     padding: 15px;
+    &.no-sidebar {
+        left: -250px;
+    }
 }

@@ -1,17 +1,23 @@
 * {
     box-sizing: border-box;
+    padding: 0;
+    margin: 0;
 }
+
 body {
 
 }
 .page {
     min-height: 100vh;
-    .content {
+    .content-area {
         width: calc(100% - 250px);
         padding: 15px;
         float: right;
         min-height: 100%;
         transition: 0.3s;
         will-change: width;
+        &.no-sidebar {
+            width: 100%;
+        }
     }
 }

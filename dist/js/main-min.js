@@ -1,1 +1,1 @@
-var myFName="Mohamed",mySName="Ahmed";
+var toggleSidebar=document.querySelector(".toggle-sidebar"),sideBar=document.querySelector(".sidebar"),conentArea=document.querySelector(".content-area");toggleSidebar.onclick=(()=>{sideBar.classList.toggle("no-sidebar"),conentArea.classList.toggle("no-sidebar")});

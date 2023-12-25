@@ -1,1 +1,0 @@
-var mySName = "Ahmed"

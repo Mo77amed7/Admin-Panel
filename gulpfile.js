@@ -21,7 +21,7 @@ gulp.task('html', function(){
 
 // css task
 gulp.task('css', function(){
-    return gulp.src(['stage/css/**/*.scss', 'stage/css/**/*.scss'])
+    return gulp.src(['stage/css/**/*.css', 'stage/css/**/*.scss'])
         .pipe(sourcemaps.init())
         .pipe(sass({outputStyle: 'compressed'}).on('error', sass.logError))
         .pipe(autoprefixer())
