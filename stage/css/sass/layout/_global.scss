@@ -3,11 +3,13 @@
     padding: 0;
     margin: 0;
 }
+body {
+    font-family: 'Open Sans', sans-serif;
+}
 .page {
     min-height: 100vh;
     .content-area {
         width: calc(100% - 250px);
-        padding: 15px;
         float: right;
         min-height: 100vh;
         transition: 0.3s;

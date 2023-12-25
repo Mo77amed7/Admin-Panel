@@ -14,7 +14,7 @@
     }
     .logo {
         font-weight: bold;  
-        font-size: 22px;
+        font-size: 2rem;
     }
     .links {
         margin-top: 20px;
@@ -61,8 +61,7 @@
         }
         .minilinks{
             position: relative;
-            height: 0;
-            transition: height 0.3s ease;
+            display:none;
             &::before {
                 position: absolute;
                 content: "";
@@ -91,7 +90,7 @@
                 }
             }
             &.show {
-                height: 100%;
+                display: block;
             }
         }
     }
