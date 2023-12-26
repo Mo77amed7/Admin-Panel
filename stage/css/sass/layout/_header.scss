@@ -136,17 +136,18 @@
                     }
                     i {
                         &.setting {
-                            color:green;
+                            color:#2980b9;
                         }
                         &.user {
-                            color: blue;
+                            color: #16a085;
                         }
                         &.logout {
-                            color: red;
+                            color: #c0392b;
                         }
                     }
                     span {
                         float: right;
+                        color: rgb(77, 76, 76);
                     }
                 }
             }

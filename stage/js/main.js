@@ -54,3 +54,10 @@ function closeFullscreen() {
         document.msExitFullscreen();
     }
 }
+
+var gearSettBox = document.querySelector(".gear-settingsbox");
+var toggleSettBox = document.querySelector(".gear-settingsbox i")
+gearSettBox.onclick = () => {
+    gearSettBox.parentElement.classList.toggle("show");
+    toggleSettBox.classList.toggle("fa-spin")
+}
