@@ -2,4 +2,25 @@
     i.fa.fa-exchange.fa-lg.toggle-sidebar
     .dropdown.notification
         i.fa-solid.fa-bell.notification(data-bs-toggle='dropdown' aria-expanded='false')
-        ul.dropdown-menu Notification
+        ul.dropdown-menu.list-unstyled
+            li.num-notify notification 
+                span 50
+            li 
+                ul.mini-notify.list-unstyled 
+                    li 
+                        i.fa-solid.fa-envelope
+                        a(href="#") get your email notifications
+                    li 
+                        i.fa-brands.fa-whatsapp
+                        a(href="#") get your whatsapp notifications
+                    li 
+                        i.fa-brands.fa-facebook 
+                        a(href="#") get your facebook notifications
+                    li 
+                        i.fa-brands.fa-twitter 
+                        a(href="#") get your twitter notifications
+                    li 
+                        i.fa-brands.fa-linkedin 
+                        a(href="#") get your linkedin notifications
+            li.show-notify 
+                a(href="#") show all notifications

@@ -18,14 +18,51 @@
             border-radius: 4px;
             min-width: 600px;
             inset: 10px auto 0 auto!important;
+            padding:0;
             &::before {
                 content: "";
                 position: absolute;
                 top:-19px;
-                left:2px;
+                left:0px;
                 border-width: 10px;
                 border-style: solid;
-                border-color: transparent transparent red transparent;
+                border-color: transparent transparent rgb(60, 59, 59) transparent;
+            }
+            a {
+                text-decoration: none;
+                text-transform: capitalize;
+                color: black;
+            }
+            .num-notify {
+                background-color: rgb(60, 59, 59);
+                color: white;
+                padding: 10px;
+                span {
+                    float:right;
+                }
+            }
+            .mini-notify {
+                padding: 15px;
+                background-color: white;
+                li {
+                    padding: 10px;
+                    i {
+                        background-color: rgb(60, 59, 59);
+                        margin-right: 10px;
+                        border-radius: 50%;
+                        color: #eee;
+                        width: 25px;
+                        height: 25px;
+                        text-align: center;
+                        line-height: 25px;
+                    }
+                }
+            }
+            .show-notify {
+                padding: 10px;
+                background-color: white;
+                text-align: center;
+                border-top: 1px solid #ccc;
             }
         }
     }
