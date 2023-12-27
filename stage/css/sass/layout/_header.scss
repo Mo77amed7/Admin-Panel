@@ -3,6 +3,9 @@
     padding: 15px;
     .toggle-sidebar {
         cursor: pointer;
+        &:hover {
+            color: #16a085;
+        }
     }
     i.notification-header {
         cursor: pointer;
@@ -104,6 +107,7 @@
                 border-bottom: 1px solid #ccc;
                 h4 {
                     font-weight: bold;
+                    color: #16a085;
                 }
                 p {
                     font-size: 14px;

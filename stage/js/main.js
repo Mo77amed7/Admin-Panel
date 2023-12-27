@@ -61,3 +61,12 @@ gearSettBox.onclick = () => {
     gearSettBox.parentElement.classList.toggle("show");
     toggleSettBox.classList.toggle("fa-spin")
 }
+
+var coloroption = document.querySelectorAll(".color-options ul li");
+var themeClasses = [];
+coloroption.forEach(el => {
+    el.onclick = (e) => {
+        
+        e.target.classList.add("active")
+    }
+})

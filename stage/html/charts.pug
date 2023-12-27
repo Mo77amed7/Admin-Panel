@@ -1,0 +1,17 @@
+-var pageTitle = "Charts Page"
+doctype html
+html(lang="en")
+    head
+        include pug/layout/meta
+        title #{pageTitle}
+        include pug/layout/links
+    body
+        include pug/component/settings-box
+        .page.home-page
+            include pug/layout/sidebar
+            .content-area  
+                include pug/layout/header
+                .container-fluid
+                    .content
+                        include pug/component/info
+        include pug/layout/scripts 

@@ -37,6 +37,9 @@
                     border: 2px solid white;
                     transform: translateY(-50%);
                 }
+                &.active::before {
+                    border-color: #16a085;
+                }
                 &:hover {
                     padding-left: 20px;
                 }
@@ -47,7 +50,6 @@
                     transform: translateY(-50%);
                     transition: 0.3s;
                     &.rotate {
-                        transform-origin: center;
                         transform: rotate(90deg);
                     }
                 }

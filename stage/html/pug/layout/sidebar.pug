@@ -2,7 +2,7 @@
     .logo.text-center Elzero 
     ul.links.list-unstyled
         li
-            a(href="#") Homepage
+            a(href="homepage.html" class = pageTitle === 'Home Page' ? 'active' : '') Homepage
         li
             a(href="#").sub Forms 
                 i.fa-solid.fa-angle-right
@@ -17,3 +17,5 @@
             ul.minilinks.list-unstyled 
                 li: a(href="#") Loading 
                 li: a(href="#") Breadcrumbs
+        li 
+            a(href="charts.html" class = pageTitle === "Charts Page" ? 'active' : '') Chartpage

@@ -6,8 +6,15 @@ $themes: (
 
 @each $theme, $map in $themes {
     .#{$theme} {
-        .className {
-            color: map-get($map, color);
+        $color: map-get($map, color);
+        .content .info h2 {
+            color: $color;
+        }
+        .header .toggle-sidebar:hover {
+            color: $color;
+        }
+        .header .dropdown-user .dropdown-menu .info h4 {
+            color: $color;
         }
     }
 }

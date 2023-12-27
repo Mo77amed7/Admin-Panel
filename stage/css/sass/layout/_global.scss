@@ -18,5 +18,13 @@ body {
         &.no-sidebar {
             width: 100%;
         }
+        .content {
+            .info {
+                h2 {
+                    color: #16a085;
+                    font-weight: bold;
+                }
+            }
+        }
     }
 }

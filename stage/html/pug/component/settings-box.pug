@@ -3,8 +3,10 @@
         i.fa-solid.fa-gear
     .color-options 
         h4 Color Options
-        ul 
-            li 
+        - var themes = ["green-theme", "blue-theme", "red-theme"]
+        ul.list-unstyled
+            each theme in themes 
+                li(data-theme=theme)
     .font-options 
         h4 Font Options
     .sidebar-options
