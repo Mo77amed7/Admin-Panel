@@ -9,5 +9,7 @@
                 li(data-theme=theme)
     .font-options 
         h4 Font Options
-    .sidebar-options
-        h4 Sidebar Options
+        - var fonts = ["open", "cairo", "Alex"]
+        select
+            each font in fonts 
+                option(value=font)=font

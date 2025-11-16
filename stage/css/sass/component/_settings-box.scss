@@ -52,4 +52,17 @@
             }
         }
     }
+    .font-options {
+        text-align: center;
+        padding: 10px;
+        select {
+            width: 100px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            padding: 2px 5px;
+            option {
+                text-transform: capitalize;
+            }
+        }
+    }
 }
